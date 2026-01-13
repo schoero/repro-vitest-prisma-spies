@@ -1,0 +1,19 @@
+{
+  "name": "vitest-prisma-spies",
+  "version": "0.0.1",
+  "description": "",
+  "scripts": {
+    "test": "vitest run reproduce.test.ts"
+  },
+  "keywords": [],
+  "author": "Roger Schönbächler",
+  "license": "MIT",
+  "type": "module",
+  "devDependencies": {
+    "@prisma/client": "^6.19.2",
+    "@types/node": "^25.0.7",
+    "prisma": "^6.19.2",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.17"
+  }
+}
